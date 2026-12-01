@@ -1,4 +1,4 @@
-13 Biggest Secrets of Math
+13 Biggest Math Secrets
 
 If you think math is difficult to learn,
 
@@ -536,7 +536,7 @@ Subtraction goes to the left.
 
 The bigger marks keep track of
 
-the tens digit, the smaller tic marks
+the tens digit, the smaller tick marks
 
 keep track of the units digit.
 
@@ -564,17 +564,17 @@ one tenth of an inch.
 
 The pattern of decimal inches is simple.
 
-There is a large tic mark
+There is a large tick mark
 
 at half an inch.
 
-The smaller tic marks
+The smaller tick marks
 
 are easy to count
 
 two at a time.
 
-These tic marks are named point two,
+These tick marks are named point two,
 
 point four, point six, and point eight.
 
@@ -648,7 +648,7 @@ with zero in the middle.
 
 Then ask students to count up
 
-and down on the decimal tic marks
+and down on the decimal tick marks
 
 as they add and subtract
 
@@ -774,17 +774,15 @@ both digits in the cents portion,
 
 even if one or both are zero.
 
-Choosing units that avoid
+Choosing integer units
 
-having to type any decimal points
+that avoid decimal points
 
 has a hidden advantage
 
 in the world of computers.
 
-In the future, mobile phones and
-
-computers at datacenters
+In the future, datacenters
 
 will save lots of electricity
 
@@ -802,9 +800,9 @@ to power-hungry floating-point
 
 processing chips
 
-that waste electricity
+that waste time and electricity
 
-as they keep track of
+keeping track of
 
 decimal points.
 
@@ -1052,17 +1050,23 @@ of a right triangle divided by
 
 the width of that triangle.
 
-Instead of just reading about triangles
+Especially let's move beyond words
 
-students should watch
+and static images in textbooks
 
-well-designed animated videos.
+to teach young students to deeply
 
-It's time to teach a deep understanding
+understand triangles.
 
-of triangles in ways that move beyond words
+The insights they gain will simplify
 
-and static images in textbooks.
+many other math topics
+
+including mapping, trigonometry,
+
+engineering, physics,
+
+geometry, and even calculus.
 
 [section title] The secret of Math History
 
@@ -1180,7 +1184,7 @@ were precious resources,
 
 and why so many buildings
 
-don't have a thirteen floor.
+don't have a thirteenth floor.
 
 Jumping ahead to the future,
 
@@ -1212,7 +1216,7 @@ titled "Ranked Choice Voting Plus
 
 Defeats the Blocking Tactic."
 
-It's at VoteFair dot org.
+The video is at VoteFair dot org.
 
 Math history, if taught well,
 
@@ -1252,7 +1256,7 @@ Integrals allow us to exactly calculate
 
 the area under a polynomial curve.
 
-Yet for many people climbing the
+Yet for many people, climbing the
 
 "advanced-placement" mountain
 
@@ -1266,19 +1270,37 @@ very very few professions
 
 use calculus for any calculations.
 
-In a similar way, advanced algebra
+In a similar way, advanced algebra,
+
+especially linear algebra,
 
 is filled with beautiful concepts
 
-that involve vectors, matrices,
+that everyone uses every day,
 
-advanced trigonometry,
+yet very few professions require
 
-and imaginary numbers.
+understanding them.
 
-Yet these topics also aren't used
+In particular,
 
-in hardly any professions.
+multiplying a matrix times a vector
+
+is what does the rotations and
+
+size changes in these animations,
+
+it's a foundational part
+
+of recommending movies and music
+
+you might like,
+
+and artifical intelligence
+
+uses many matrix multiplications
+
+when it responds to what you type.
 
 So why have schools built a
 
@@ -1344,11 +1366,11 @@ and advanced trigonometry.
 
 Additional businesses profit from
 
-preparing students to take
+preparing students to take those
 
 college-entrance math exams.
 
-And universities can gain prestige
+Universities gain prestige
 
 and charge higher tuition
 
@@ -1368,41 +1390,25 @@ moved into earlier grade levels.
 
 This approach will free up time
 
-for students to learn real-life skills
+for students to learn to solve
 
-in high school that are currently
+real-life problems that,
 
-untaught, yet useful.
+unlike homework problems,
 
-Especially useful would be to teach
+artificial intelligence
 
-non-math problem solving skills.
+cannot be trained to solve.
 
-This skill has suddenly become more
+Everyone on our planet will benefit
 
-important now that artificial intelligence
+from more people learning
 
-can easily solve most math problems.
+clear thinking skills
 
-A few people who financially benefit
+so we can more quickly create
 
-from existing math-education traditions
-
-will fear loosing some financial income.
-
-Yet everyone on our planet will benefit
-
-from having more scientists and
-
-mathematicians working to help
-
-businesses reach higher levels
-
-of economic prosperity,
-
-and helping to create solutions
-
-to the many challenges
+solutions to the many challenges
 
 our planet now faces.
 
@@ -1538,7 +1544,7 @@ the underlying insightful concepts.
 
 [section title] The secret of Math Testing
 
-Multiple choice tests are obsolete.
+Multiple-choice tests are becoming obsolete.
 
 This is the next math secret.
 
@@ -1550,121 +1556,105 @@ multiple-choice tests,
 
 let's consider this question.
 
-"What will replace multiple-choice tests?"
+"What can begin to replace
 
-These tests will be replaced by
+multiple-choice tests?"
 
-computer software that uses elements
+Long ago, Alexander the Great
 
-of artificial intelligence to provide
+received tutoring from Aristotle.
 
-each and every math student with
+In modern times, kids from wealthy families
 
-a private math tutor.
+work with privately hired math tutors.
 
-That software will be free,
+This tutoring approach is very efficient.
 
-tiny, and capable of both teaching
+That's because a good tutor integrates
 
-and testing at the same time.
+testing as a part of teaching.
 
-This is the kind of tutoring
+In particular, a tutor asks questions
 
-that Alexander the Great
+to keep track of when the student
 
-received from Aristotle.
+is paying attention,
 
-It's the kind of tutoring
+when the student is remembering
 
-that kids from wealthy families
+or forgetting previous concepts,
 
-get from privately hired math tutors.
+when the student is clearly
 
-In addition to teaching and testing,
+understanding new concepts,
 
-the best software will be fun
+and when the student struggles
 
-computer games in which
+to understand something new.
 
-the joy of mathematics
+This combination of testing
 
-will increase motivation to learn.
+and teaching doesn't work well
 
-Math teachers have a favorite mantra
+in a large modern classroom.
 
-to "show your work."
+And it's not compatible with
 
-Well-designed software will accomplish
+math homework traditions.
 
-this goal by following a student
+Of course the best tutors
 
-through each step the student takes,
+are rare and expensive.
 
-including tracking each press of a key
+The arrival of artificial intelligence
 
-when using an on-screen calculator.
+has opened a path to designing great
 
-When the student struggles,
+computer-based tutoring software.
 
-the software will not just recognize
+The best tutoring software
 
-the lack of understanding.
+will be fun computer games
 
-The teaching software will immediately
+that use the joy of mathematics
 
-give the student yet another way
+to inspire students to learn
 
-to understand the concept.
+much more efficiently.
 
-This development will merge testing
+The initial cost of creating
 
-with teaching.
+the best software will be high.
 
-And it will enable math teaching
+Yet over time it will become free
 
-to focus more attention on concepts,
+for every student and adult.
 
-and focus less attention on
+The math textbook industry
 
-asking students to memorize and recall
-
-carefully worded definitions
-
-of advanced terminology,
-
-which is what computers
-
-are especially good at.
-
-The math-testing industry will
+and math-testing industry will
 
 fight against this development.
 
-Yet ultimately the fight will be won
+Partly that's because textbooks
 
-by cultures and nations
+and multiple-choice tests
 
-that prioritize efficient teaching
+work well with terminology and notation,
 
-as more important than
+but not so well with teaching
 
-testing.
+how to "do math".
 
-We need to prioritize
+Traditional teaching and testing methods
 
-transforming students
+distract students from learning
 
-into adults who can invent
+the underlying math concepts
 
-valuable new technology
+that students and adults
 
-and useful innovations.
-
-This pursuit of valuable innovations
-
-is why governments spend so much money
-
-on public education.
+need in nearly all professions.
 
 [section title] The secret of Math Notation
 
@@ -1948,61 +1938,23 @@ than memorizing math equations
 
 and carefully defined terminology.
 
-With this secret in mind,
+This concept fits within the
 
-suppose you have a financial investment
+broader need for deeper thinking
 
-that increases by fifteen percent,
+throughout all of math.
 
-and then decreases by fifteen percent.
+The need for deeper thinking
 
-Have you gained money
+is especially important
 
-or lost money?
+in statistics because so-called
 
-Or are you back to your
+normal distributions are not normal
 
-original dollar amount?
+in the real-life problems we encounter
 
-Even after studying statistics,
-
-most people have to think carefully
-
-about this question.
-
-This deeper kind of thinking
-
-is what's needed. Unfortunately
-
-lots of people want to quickly assume
-
-the percent numbers can be added
-
-and subtracted, as if an increase
-
-of fifteen percent followed by
-
-a decrease of fifteen percent
-
-yields no change.
-
-Instead, deeper thinking reveals
-
-the result is a smaller number,
-
-which means there is a loss of money.
-
-Numbers are great. They give us information.
-
-Yet numbers, especially statistics,
-
-also make it easy to believe we know
-
-more than what we actually know.
-
-So we always need to dig deep
-
-to reach a clear understanding.
+outside of classrooms.
 
 [section title] The secret of Geometry
 
@@ -2170,33 +2122,19 @@ and advanced terminology.
 
 If you're a teenage student
 
-who won't need calculus or geometry
+who will be using only a
+
+limited amount of math
 
 in your future profession,
 
-you can play the game of learning
+you can learn shortcuts
 
-math terminology and math notation
+for the terminology and notation
 
-just long enough to get good scores
+you will see on multiple-choice
 
-on college-entrance exams.
-
-If you will be using
-
-only a limited amount of math
-
-in your future profession,
-
-you can focus on the parts of math
-
-you will really need.
-
-Then in high school you can
-
-learn shortcuts to get good scores
-
-on multiple-choice math tests.
+college-entrance exams.
 
 If you're a parent you can now explain
 
