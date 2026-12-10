@@ -144,31 +144,39 @@ represent multiplication.
 
 This simplification is needed
 
-because algebra uses the letter X
+because computer keyboards don't have
 
-for lots of conflicting purposes.
+the special "times" symbol
 
-Also remember computer keyboards
+that's taught to kids,
 
-only have one version of the letter X.
+and because the similar letter X
+
+has multiple other uses
+
+within algebra.
 
 Another needed simplification
 
-is to allow children to use
+is to allow children to use either
 
-either uppercase or lowercase letters
+uppercase or lowercase letters
 
-to represent unknown values.
+any way they want,
+
+without concern about the difference
+
+between known and unknown values.
 
 Kids do need to learn about negative numbers.
 
 Shortly you'll learn how these can be introduced.
 
-The advanced, and seldom-needed,
+The seldom-needed and confusing
 
-and confusing parts of algebra
+parts of algebra can be taught
 
-can be taught during high school,
+during high school,
 
 just before that terminology and notation
 
@@ -266,25 +274,23 @@ dividing one by the other
 
 gives you the number one.
 
-If both numbers are positive,
-
-and the first number you enter
+If the first number you enter
 
 on a calculator is larger
 
 than the second number,
 
-the result will be larger than one.
+the result will be larger than one,
+
+assuming both numbers are positive.
 
 If instead the first number
 
 is smaller than the second number,
 
-the result will be less than one
+the result will be less than one,
 
-but larger than zero,
-
-assuming the numbers are both positive.
+but larger than zero.
 
 A familiar use of division is
 
@@ -378,7 +384,9 @@ Young students need an early introduction
 
 to the slash symbol they will be using
 
-on calculators, computer keyboards, and spreadsheets.
+on computer keyboards and spreadsheets,
+
+and some calculators.
 
 Alas, most schools fail to fully teach
 
@@ -390,13 +398,13 @@ struggle to understand chemistry,
 
 physics, trigonometry, and statistics.
 
-Those kinds of math problems,
+Those fields, and real life,
 
-and many real-life math problems,
+are filled with math problems
 
-would become so much easier to solve
+that become easier to solve
 
-if students were taught to understand
+when students fully understand
 
 what division really does.
 
@@ -408,7 +416,7 @@ useful for doing comparisons.
 
 When someone requests filling their
 
-glass "three fourths full,"
+drinking cup "three fourths full,"
 
 that's clear. In contrast,
 
@@ -462,9 +470,9 @@ add and subtract fractions.
 
 That's not a useful skill
 
-if you already know the numbers.
+in real life.
 
-You might disagree if you are a carpenter
+You might disagree if you're a carpenter
 
 who uses a metal tape measure,
 
@@ -488,7 +496,9 @@ In contrast, if the fraction
 
 is being used for communication,
 
-there's no need to do division.
+there's no need to do
+
+that kind of division.
 
 [section title] The secret of Decimal Inches
 
@@ -536,9 +546,17 @@ Subtraction goes to the left.
 
 The bigger marks keep track of
 
-the tens digit, the smaller tick marks
+the digits to the left of the
 
-keep track of the units digit.
+decimal point.
+
+The smaller tick marks
+
+keep track of the first digit
+
+to the right of the
+
+decimal point.
 
 Some educators think we should avoid
 
@@ -566,7 +584,7 @@ The pattern of decimal inches is simple.
 
 There is a large tick mark
 
-at half an inch.
+at the point five position.
 
 The smaller tick marks
 
@@ -706,9 +724,13 @@ Some people think we should
 
 abandon non-metric units.
 
-Actually we don't need to abandon
+Actually non-metric units
 
-using yards for football fields,
+are very useful for communication.
+
+Let's continue to use
+
+yards for football fields,
 
 feet for cutting lumber,
 
@@ -717,10 +739,6 @@ inches for clothing sizes,
 and assorted measuring devices
 
 in the kitchen.
-
-All of these units are useful
-
-for communication.
 
 It's only during calculations
 
@@ -732,7 +750,7 @@ After doing a calculation
 
 we can use an internet search engine
 
-to convert the results
+to convert the result
 
 into any unit we want.
 
@@ -790,11 +808,13 @@ by using well-chosen units
 
 that are always integers.
 
-This means addition,
+That's because addition and subtraction,
 
-subtraction, and multiplication
+and even multiplication,
 
-can be done without sending data
+can be done in memory chips,
+
+without sending those numbers
 
 to power-hungry floating-point
 
@@ -846,19 +866,17 @@ in miles per minute to
 
 convert into miles per hour.
 
-Always remember you
+The secret about units
 
-don't have to choose
+is you don't have to choose
 
 the same unit for both
 
-calculation and
-
-communication.
+calculation and communication.
 
 Choose whatever measuring unit
 
-best meets your calculation needs
+best meets your calculation needs,
 
 and choose whatever measuring unit
 
@@ -888,13 +906,23 @@ At that point they are ready
 
 to learn to draw a map.
 
+To create a map,
+
+the student aligns the straightedge
+
+to a distant point,
+
+then they draw a line
+
+along the straightedge.
+
 Outdoors the map can be of
 
 fence posts and corners of buildings.
 
-Indoors the map can be of the
+Indoors the map can be of
 
-classroom or an assembly hall.
+an assembly hall or classroom.
 
 To draw this map there must be
 
@@ -906,11 +934,13 @@ the child draws two Xs where they
 
 imagine the tables will be located
 
-on their completed map. Then,
+on their completed map.
 
-using the straightedge, they need
+The student draws a straight line
 
-to draw a line between these two Xs.
+between these two Xs.
+
+Now here's the mapping secret.
 
 At each table the child needs to
 
@@ -930,25 +960,23 @@ the X that represents the
 
 table they are currently at.
 
-That same process is repeated
+This same process is repeated
 
 at the other table.
 
 The place where two lines to the
 
-same location cross is the
+same location cross is where
 
-location of that wall's corner
+the object is located on the map.
 
-or fence post. The walls and
+Walls and fences can be drawn as
 
-fences can be drawn as straight
+straight lines between appropriate points.
 
-lines between these points.
+After children later learn
 
-After these children later learn
-
-multiplication and division
+multiplication and division,
 
 they can use their decimal rulers
 
@@ -968,9 +996,9 @@ will bring joy and
 
 valuable math insights.
 
-This map-making can be combined
+This map-making can be combined with
 
-with their algebraic mystery-solving skills.
+their algebraic mystery-solving skills.
 
 Here the math secret is that
 
@@ -1024,9 +1052,11 @@ geometry courses, they can more quickly
 
 learn college-entrance geometry topics,
 
-such as the cleverest steps in
+such as graphing negative numbers,
 
-Euclid's proofs.
+and the cleverest steps in
+
+Euclid's geometry proofs.
 
 When students reach a physics course
 
@@ -1050,13 +1080,13 @@ of a right triangle divided by
 
 the width of that triangle.
 
-Especially let's move beyond words
+Students need to move beyond
 
-and static images in textbooks
+the words and static images
 
-to teach young students to deeply
+in textbooks that make it difficult
 
-understand triangles.
+to deeply understand triangles.
 
 The insights they gain will simplify
 
@@ -1200,7 +1230,7 @@ That future math history will include
 
 the confusing math behind
 
-well-designed election-methods
+well-designed election methods
 
 that are now increasingly
 
@@ -1254,7 +1284,9 @@ at every moment during its fall.
 
 Integrals allow us to exactly calculate
 
-the area under a polynomial curve.
+the position of a spacecraft
+
+at any moment in time.
 
 Yet for many people, climbing the
 
@@ -1270,9 +1302,7 @@ very very few professions
 
 use calculus for any calculations.
 
-In a similar way, advanced algebra,
-
-especially linear algebra,
+In a similar way, linear algebra
 
 is filled with beautiful concepts
 
@@ -1280,27 +1310,31 @@ that everyone uses every day,
 
 yet very few professions require
 
-understanding them.
+understanding how those concepts work.
 
-In particular,
+Multiplying a matrix times a vector
 
-multiplying a matrix times a vector
+is a big part of linear algebra.
 
-is what does the rotations and
+Matrix multiplications do the rotations
 
-size changes in these animations,
+and size changes in these animations.
 
-it's a foundational part
+Matrix multiplications reveal
 
-of recommending movies and music
+which music and which movies appear in your
 
-you might like,
+"recommended for you" lists.
 
-and artifical intelligence
+Matrix multiplications
 
-uses many matrix multiplications
+involving vectors with
 
-when it responds to what you type.
+thousands of numbers
+
+are a big part of how
+
+artificial intelligence works.
 
 So why have schools built a
 
@@ -1310,7 +1344,7 @@ of a mountain for a quick view
 
 of the mathematical beauty
 
-in calculus and advanced algebra?
+in calculus and linear algebra?
 
 There are two reasons.
 
@@ -1322,11 +1356,11 @@ who will pioneer advances in
 
 software, electronics, chemistry,
 
-biochemistry, aviation, satellites,
+biochemistry, aviation, nanotechnology,
 
-and space travel. And they want
+satellites, and space travel.
 
-to train future engineers
+And they want to train future engineers
 
 who will pioneer new products,
 
@@ -1352,27 +1386,19 @@ for training scientists and engineers.
 
 The uglier reason for focusing on
 
-seldom-used math concepts
+seldom-needed math skills
 
-is that lots of businesses
+such as calculus and linear algebra
 
-earn lots of money testing students
+is that college-entrance exams
 
-on the advanced math topics
+have created a very profitable industry.
 
-of calculus, advanced algebra,
+Colleges and universities
 
-and advanced trigonometry.
+contribute to this profit-creating path
 
-Additional businesses profit from
-
-preparing students to take those
-
-college-entrance math exams.
-
-Universities gain prestige
-
-and charge higher tuition
+because they can charge higher tuition
 
 if more of their graduates
 
@@ -1384,7 +1410,7 @@ Fortunately the most useful parts
 
 of basic calculus and some
 
-advanced algebra can be
+linear algebra can be
 
 moved into earlier grade levels.
 
@@ -1398,125 +1424,95 @@ unlike homework problems,
 
 artificial intelligence
 
-cannot be trained to solve.
+cannot as easily solve.
 
 Everyone on our planet will benefit
 
 from more people learning
 
-clear thinking skills
+clear thinking skills.
 
-so we can more quickly create
+We need that clearer thinking
 
-solutions to the many challenges
+to more quickly create solutions
+
+to the many challenges
 
 our planet now faces.
 
 [section title] The secret of Math Terminology
 
-When scientists and engineers design
-
-an innovative structure they don't think
-
-of the name "Pythagorean theorem"
-
-every time they use the concept that,
-
-for a right triangle, the sum of the
-
-squares of the two shorter sides
-
-equals the square of the longer side.
-
-Yet terminology dominates math tests
+Terminology dominates math tests
 
 as if a student who doesn't remember
 
-this name does not fully understand
+the name Pythagorean theorem
 
-the underlying concept.
+doesn't understand the concept it names.
 
 Let's keep things in perspective.
 
 Multiple civilizations discovered
 
-this concept and used it for many
+this math concept and used it
 
-centuries before Pythagoras was born.
+for many centuries
+
+before Pythagoras was born.
 
 Why do math textbooks and
 
-standardized tests put so much
+math exams put so much
 
 emphasis on terminology?
 
-Up until a few decades ago,
+Until a few decades ago,
 
-before videos and audio recordings
+math knowledge was written in books.
 
-became inexpensive to produce,
+A simple way to find out if a
 
-watch, and listen to,
+student has read a chapter
 
-knowledge was written in books.
-
-An easy way to find out if a
-
-student had read a chapter
-
-in a textbook was to ask questions
+in a textbook is to ask questions
 
 about the definitions of terms
 
 defined in the chapter.
 
-In fact, the same companies
+Now, textbooks have competition.
 
-that write test questions
+Videos and audiobooks
 
-also publish school textbooks.
+have become inexpensive
 
-Here the big secret is that
+to create and publish.
 
-lots and lots of math terminology
+If well-designed,
 
-is not useful to lots of people who work
+a video can very efficiently teach
 
-in the worlds of business, travel,
+an important math concept
 
-entertainment, and government.
+without also associating it with
 
-And certainly not in
+extra carefully defined terms.
 
-a kitchen or workshop.
+You've seen examples
 
-Instead it's the concepts behind the words
+of this teaching efficiency
 
-that are much more important
-
-than carefully worded definitions.
-
-Even for the useful math words
-
-proportion, scale, ratio,
-
-rate, slope, and reciprocal.
-
-It's the underlying concepts
-
-these words convey
-
-that are extremely valuable.
+while you've watched this video.
 
 When advanced terminology
 
-and carefully worded definitions
+and their carefully worded definitions
 
 are important,
 
 you can look them up
 
-on Wikipedia.
+in Wikipedia.
 
 In fact, artificial intelligence
 
@@ -1526,9 +1522,13 @@ which is one of the reasons
 
 artificial intelligence aces math tests.
 
-This means math education
+This brings us to another
 
-should reduce the number of math terms
+big math secret.
+
+Math education should reduce
+
+the number of math terms
 
 being taught in school.
 
@@ -1536,11 +1536,13 @@ Not because they aren't important.
 
 But because testing whether
 
-students have memorized terminology
+a student has memorized a math term
 
-distracts from deeply learning
+distracts from testing whether
 
-the underlying insightful concepts.
+the student deeply understands
+
+the underlying math concept.
 
 [section title] The secret of Math Testing
 
@@ -1600,11 +1602,11 @@ in a large modern classroom.
 
 And it's not compatible with
 
-math homework traditions.
+traditional math homework.
 
-Of course the best tutors
+The best tutors have been
 
-are rare and expensive.
+rare and expensive.
 
 The arrival of artificial intelligence
 
@@ -1622,39 +1624,47 @@ to inspire students to learn
 
 much more efficiently.
 
-The initial cost of creating
-
-the best software will be high.
-
-Yet over time it will become free
-
-for every student and adult.
-
 The math textbook industry
 
 and math-testing industry will
 
 fight against this development.
 
-Partly that's because textbooks
+Their fights will be successful
 
-and multiple-choice tests
+for awhile.
 
-work well with terminology and notation,
+However, eventually,
 
-but not so well with teaching
+the cost of creating
+
+the best tutoring software
+
+will decline dramatically.
+
+Then public libraries will offer
+
+access that's basically free.
+
+Finally it will be easy to learn
 
 how to "do math".
 
-Traditional teaching and testing methods
+And to learn advanced math skills
 
-distract students from learning
+such as calculus,
 
-the underlying math concepts
+trigonometry, and linear algebra.
 
-that students and adults
+That same tutoring software
 
-need in nearly all professions.
+will replace multiple-choice tests
+
+as the best way to test math skills
+
+in students applying to college,
+
+and in employees applying for jobs.
 
 [section title] The secret of Math Notation
 
@@ -1664,65 +1674,127 @@ equation E equals M C squared.
 
 Notice the spoken version of this
 
-equation uses the word "squared."
+equation uses the word "squared"
 
-In contrast, the written version
+instead of speaking the words
 
-writes the digit two as a superscript
+"superscript small font digit two".
 
-written in a smaller font.
+Another spoken alternative is to say
 
-In prior centuries, writing on paper
+"energy equals mass times speed of light squared."
 
-and printing on paper was the only
+When this equation is typed using a
 
-affordable and convenient way to
+computer keyboard the result
 
-communicate math equations.
+looks like this.
 
-As a result, the notation for
+Math notation is beautiful to
 
-math equations developed in ways
+mathematicians and scientists.
 
-that are awkward to speak,
+There are historic reasons
 
-yet convenient to write and print.
+involving paper, ink, and time
 
-Now that we can speak into microphones
+that account for algebra's
 
-it's easier to say "energy equals
+"order of operations" rules,
 
-mass times speed of light squared."
+and many other rigorous notation rules.
 
-But that takes longer to write.
+Unfortunately textbooks, teachers,
 
-Math notation is slowly developing
+and the college-entrance-exam industry
 
-to allow math information to
+pretend that understanding the
 
-be typed and spoken.
+math notation used by mathematicians
 
-During this transition let's not
+is an important part of
 
-insist students must only use
+being able to "do math".
 
-the notation conventions
+Actually students can learn to "do math"
 
-used by mathematicians and scientists.
+without needing to understand the
 
-The secret here is that math teachers
+math notation used by mathematicians.
 
-need to admit that written math notation
+This is the big secret about math notation.
 
-doesn't match the needs of
+Not knowing this secret is why adults
 
-most non-math-related professions.
+often assume they are to blame for
 
-Without this secret being revealed,
+struggling to learn math.
 
-students assume they are to blame
+This math secret is part of a
 
-for struggling to learn math notation.
+deeper secret.
+
+The arrival of mobile phones,
+
+computer keyboards,
+
+computer-based speech recognition,
+
+and artificial intelligence
+
+is revealing that human communication
+
+through words is still primitive
+
+compared to what future humans will use.
+
+For example, most spoken languages
+
+fail to include words that indicate
+
+the beginning and ending of a group of words.
+
+The Dashrep programming language,
+
+which is speakable, uses the words
+
+"ambee" and "amenn" to indicate
+
+the beginning and ending
+
+of a nested group of words.
+
+Software developers use the words
+
+"open paren" and "close-paren"
+
+to indicate where they would type
+
+left and right parentheses.
+
+We don't yet know what spoken words
+
+eventually will be used to indicate grouping.
+
+In the meantime, humans are still
+
+developing ways to avoid
+
+the ambiguity of words.
+
+Drawing diagrams is another way
+
+to write math information
+
+without word constraints.
+
+Your diagrams don't need to be understood
+
+by anyone else
+
+if their purpose is just to calculate
+
+a few simple numbers.
 
 Let's allow students going into
 
@@ -1738,71 +1810,15 @@ failing to keep up with
 
 recent technical developments.
 
-A similar challenge is happening
+Allow them to use any notation
 
-in computer programming languages,
+they need, such as drawing extra lines
 
-which heavily rely on symbols
+to keep track of pairs of parentheses.
 
-and punctuation marks,
+Also allow them to sketch diagrams
 
-which are not easy to speak
-
-into a microphone.
-
-Another important challenge in both
-
-math and programming languages
-
-is being able to indicate grouping.
-
-For example, division uses a
-
-long horizontal line to show
-
-that one group of values are divided
-
-by another group of values.
-
-What is the spoken version
-
-of this grouping?
-
-Computer programming languages use
-
-parentheses for these groupings.
-
-This allows the words
-
-"open paren" and "close paren"
-
-to be used to indicate groupings.
-
-The Dashrep programming language,
-
-which is speakable, uses the words
-
-"ambee" and "amenn" to indicate
-
-the beginning and ending
-
-of a nested group.
-
-We don't know what words eventually
-
-will be used to indicate grouping verbally.
-
-We do know that lots of what schools teach
-
-must somehow make the transition
-
-from written language to spoken language.
-
-Especially because
-
-artificial intelligence can now
-
-understand spoken language.
+when images arise in their mind.
 
 [section title] The secret of Statistics
 
@@ -1910,33 +1926,37 @@ to compare the wage gap in this business
 
 with the wage gap in other businesses,
 
-even in other countries that pay
-
-using different currency.
-
-These comparisons become useful
-
 for making decisions about
 
 where to shop, where to get hired,
 
-and understanding the flow of money
+and how to offer tax incentives
 
-into and out of the local economy.
+that increase the amount of money
 
-These examples demonstrate
+flowing into the local economy.
 
-the secret of statistics,
+The arrival of faster computers
 
-which is that
+is giving us ways to discover
 
-understanding what each number
+hidden patterns, including
 
-really means is more important
+music and movie categories
 
-than memorizing math equations
+that have no names.
 
-and carefully defined terminology.
+The secret of statistics
+
+is that deeply understanding
+
+what numbers really mean
+
+is much more important than
+
+memorizing math equations
+
+and statistics terminology.
 
 This concept fits within the
 
@@ -1944,15 +1964,17 @@ broader need for deeper thinking
 
 throughout all of math.
 
-The need for deeper thinking
+This need for deeper thinking
 
 is especially important
 
-in statistics because so-called
+in basic statistics because
 
-normal distributions are not normal
+so-called normal distributions
 
-in the real-life problems we encounter
+are not normal in the
+
+real-life problems we encounter
 
 outside of classrooms.
 
