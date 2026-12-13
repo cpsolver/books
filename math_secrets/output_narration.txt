@@ -1830,153 +1830,133 @@ that has an average depth
 
 of sixteen inches?
 
-Would your choice change if
+Knowing an average value is useful
 
-the median depth is also
+when your situation happens to involve
 
-sixteen inches?
+what's called a normal distribution.
 
-Would also knowing the
+In this case of wading across a river,
 
-standard deviation help you decide?
+that simple pattern is unlikely.
 
-Statistics courses spend lots of time
-
-teaching you how to characterize
-
-lots of data by reducing it
-
-to just a few numbers.
-
-Sometimes that's very useful.
-
-Often it's misleading.
-
-To answer the question about
-
-wading across a river,
-
-what you really need is a chart
+What you really need is a chart
 
 that shows the depth profile
 
 at the crossing point.
 
-Better yet, a map showing other
+This brings us to the secret
 
-river depths at other crossing points
+of statistics.
 
-would be very helpful.
+Statistics formulas and
 
-Notice the numbers for average, median,
+statistics terminology
 
-and standard deviation
+don't have much value
 
-aren't useful for this purpose.
+if you don't deeply understand
 
-Averages, medians, and standard deviations
+the meaning of the numbers
 
-serve to characterize what's called
+the formulas calculate.
 
-a normal distribution.
+Suppose you want to characterize wages
 
-If you're trying to solve a
+in a business that has six employees.
 
-challenging real-life problem,
+Wages do not fit a normal distribution.
 
-probably the situation does not involve
+So calculating an average, median,
 
-a normal distribution.
+and standard deviation isn't very useful.
 
-Suppose a business has six employees,
+Here's a calculation for something
 
-and they earn these six wage amounts.
+called a wage gap index.
 
-Here's a useful way to characterize
+It characterizes what employees
 
-this non-normal distribution.
+and customers are more likely
 
-First we split the employees at the median
+to want to measure.
 
-so the two groups have the same
+It splits the employees
 
-number of employees.
+into two groups at the median,
 
-Then we average the wages in
+calculates the average for each half,
 
-each of the two groups.
+calculates the difference
 
-Next we use subtraction to calculate
+between the two averages,
 
-a wage gap.
+and uses division to scale the result.
 
-Then we divide this wage gap
+Spreadsheets easily handle this kind of
 
-by the minimum wage.
+useful statistical calculation.
 
-The result is a dimensionless index
+Now statistics has entered a new frontier.
 
-called the wage gap index.
+Data doesn't need to fit within a spreadsheet.
 
-This wage gap index allows consumers,
+Fast computers can handle the equivalent of
 
-employees, governments, and economists
+thousands of spreadsheet columns,
 
-to compare the wage gap in this business
+millions of spreadsheet rows,
 
-with the wage gap in other businesses,
+and large numbers of spreadsheet tables.
 
-for making decisions about
+Using trial-and-error tests that
 
-where to shop, where to get hired,
+involve countless matrix calculations,
 
-and how to offer tax incentives
+AI calculations can discover
 
-that increase the amount of money
+hidden correlations.
 
-flowing into the local economy.
+For example, here's a data scenario
 
-The arrival of faster computers
+where a correlation becomes clear only when
 
-is giving us ways to discover
+the data is rotated to show an interaction
 
-hidden patterns, including
+between three dimensions.
 
-music and movie categories
+This gives you a visual idea of how
 
-that have no names.
+computers identify music and movies
 
-The secret of statistics
+that are "recommended for you".
 
-is that deeply understanding
+Advanced kinds of artificial intelligence
 
-what numbers really mean
+basically extend these kinds of calculations.
 
-is much more important than
+The results can be insightful.
 
-memorizing math equations
+The results can look meaningful.
 
-and statistics terminology.
+Yet remember that knowing
 
-This concept fits within the
+the average depth of a river
 
-broader need for deeper thinking
+can appear to be meaningful,
 
-throughout all of math.
+yet is based on a flawed assumption
 
-This need for deeper thinking
+that is easy to forget.
 
-is especially important
+Always seek to deeply understand
 
-in basic statistics because
+what calculated numbers mean.
 
-so-called normal distributions
+Especially in the real-life problems
 
-are not normal in the
-
-real-life problems we encounter
-
-outside of classrooms.
+you encounter outside of classrooms.
 
 [section title] The secret of Geometry
 
@@ -2028,13 +2008,11 @@ textbook publishing industry.
 
 We now have inexpensive computers
 
-in our pockets,
+in our pockets
 
-and free open-source software,
+and free open-source software
 
-that now make it easy to
-
-create and consume
+that make it easy to create and consume
 
 graphic-filled educational books
 
@@ -2046,7 +2024,7 @@ that are difficult to convey in words.
 
 For example,
 
-this animation demonstrates
+here's an animation that demonstrates
 
 a way to remember how to calculate
 
@@ -2150,11 +2128,13 @@ limited amount of math
 
 in your future profession,
 
-you can learn shortcuts
+you can learn test-taking shortcuts
 
-for the terminology and notation
+and temporarily remembering some
 
-you will see on multiple-choice
+math terminology and notation
+
+you will soon see on multiple-choice
 
 college-entrance exams.
 
@@ -2230,7 +2210,7 @@ where math's joy is hidden.
 
 Narration by ....
 
-Ai-generated images created at
+AI-generated images created at
 
 Craiyon dot com.
 
